@@ -1,0 +1,35 @@
+ISO/IEC 27001 - Information Security Management Overview
+
+Introduction
+
+ISO/IEC 27001 is an international standard for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It is built around a risk management process and uses a set of security controls organized into themes.
+
+Plan-Do-Check-Act Cycle
+
+ISO 27001 follows a continual improvement cycle: Plan (establish the ISMS, assess risks, select controls), Do (implement and operate the ISMS and controls), Check (monitor, measure, and audit the ISMS), and Act (take corrective and preventive action based on findings). This cycle ensures the ISMS adapts as risks, technology, and business needs evolve.
+
+Risk Assessment and Statement of Applicability
+
+Organizations must perform a formal risk assessment identifying information assets, threats, vulnerabilities, and the likelihood and impact of risk scenarios. Based on this assessment, organizations select applicable controls from Annex A and document their justification in a Statement of Applicability (SoA), explaining which controls are implemented, which are excluded, and why.
+
+Access Control Requirements
+
+Access control is addressed under the organizational and technological control themes. ISO 27001 requires organizations to establish an access control policy based on business and security requirements. Key requirements include:
+- User access provisioning and de-provisioning processes tied to employment status changes.
+- The principle of least privilege, granting users only the access necessary for their role.
+- Segregation of duties to reduce the risk of unauthorized or unintentional modification of assets.
+- Periodic review of user access rights, including privileged and administrative accounts.
+- Strong authentication mechanisms, including multi-factor authentication for remote access and privileged accounts.
+- Secure logon procedures and protection of authentication information (e.g., passwords, tokens).
+
+Asset Management
+
+Organizations must maintain an inventory of information assets, including data, hardware, and software, and assign ownership for each asset. Assets must be classified according to their sensitivity and criticality, and handling procedures (labeling, storage, transmission, disposal) must align with that classification. Acceptable use policies define how employees may use assets, and procedures must exist for the return of assets upon termination of employment.
+
+Incident Management
+
+ISO 27001 requires a documented information security incident management process. This includes procedures for reporting security events and weaknesses, assessment and decision-making regarding whether an event constitutes an incident, response and recovery from incidents, and collection of evidence. Organizations should also learn from incidents by feeding lessons learned back into risk assessments and control improvements.
+
+Certification
+
+Organizations can be certified to ISO 27001 by an accredited certification body following a formal audit. Certification demonstrates to customers, regulators, and partners that the organization has implemented a systematic and effective approach to managing information security risk.

@@ -1,0 +1,41 @@
+NIST Cybersecurity Framework (CSF) 2.0 - Overview
+
+Introduction
+
+The NIST Cybersecurity Framework (CSF) provides organizations with a common language and structured approach for managing and reducing cybersecurity risk. Version 2.0 expanded the framework to apply to organizations of all sizes and sectors, not just critical infrastructure operators.
+
+The Six Core Functions
+
+CSF 2.0 organizes cybersecurity outcomes into six high-level functions: Govern, Identify, Protect, Detect, Respond, and Recover. Together these functions provide a comprehensive view of the lifecycle for managing cybersecurity risk over time.
+
+Govern
+
+The Govern function is new in CSF 2.0 and sits at the center of the framework. It establishes and monitors the organization's cybersecurity risk management strategy, expectations, and policy. Govern covers organizational context, risk management strategy, roles and responsibilities, policy, and oversight of supply chain risk. This function ensures cybersecurity is treated as a source of enterprise risk alongside legal, financial, and operational risk, and that senior leadership is accountable for outcomes.
+
+Identify
+
+The Identify function develops an organizational understanding of how to manage cybersecurity risk to systems, assets, data, and capabilities. Activities in this function include asset management (maintaining an inventory of hardware, software, and data), business environment analysis, governance, risk assessment, and risk management strategy. A strong Identify function ensures the organization knows what it has, why it matters, and what could go wrong.
+
+Protect
+
+The Protect function outlines appropriate safeguards to ensure delivery of critical services and to limit or contain the impact of a potential cybersecurity event. Categories under Protect include identity management and access control, awareness and training, data security, platform security, and technology infrastructure resilience. Access control is a key element here: organizations should implement least-privilege access, multi-factor authentication for sensitive systems, and regular reviews of user permissions.
+
+Detect
+
+The Detect function defines the activities to identify the occurrence of a cybersecurity event in a timely manner. This includes continuous monitoring, anomaly and event detection, and maintaining detection processes that are tested and improved over time. Effective detection reduces dwell time - the period an attacker remains undetected inside a network.
+
+Respond
+
+The Respond function includes activities to take action regarding a detected cybersecurity incident. This covers incident response planning, communications, analysis, mitigation, and improvements. Organizations should maintain a documented, tested incident response plan that defines roles, escalation paths, and communication procedures with internal stakeholders, customers, and regulators as required.
+
+Recover
+
+The Recover function identifies appropriate activities to maintain plans for resilience and to restore any capabilities or services impaired by a cybersecurity incident. This includes recovery planning, improvements based on lessons learned, and coordination of restoration activities with internal and external parties.
+
+Implementation Tiers
+
+CSF 2.0 also defines four implementation tiers - Partial, Risk Informed, Repeatable, and Adaptive - that describe the rigor of an organization's cybersecurity risk management practices, from ad hoc and reactive (Partial) to agile and continuously improving (Adaptive).
+
+Profiles
+
+Organizational Profiles describe an organization's current or target cybersecurity posture in terms of the Framework's Functions, Categories, and Subcategories. Comparing a Current Profile to a Target Profile helps organizations identify gaps and prioritize improvement actions.
